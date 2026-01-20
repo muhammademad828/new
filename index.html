@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>صفحة تجريبية</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.8;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: #1e293b;
+            color: #fff;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        section {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #1e293b;
+        }
+
+        .card p {
+            font-size: 15px;
+        }
+
+        .contact {
+            background: #fff;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        .contact input,
+        .contact textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        .contact button {
+            background: #1e293b;
+            color: #fff;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1e293b;
+            color: #fff;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>أهلاً بيك في موقعي</h1>
+        <p>صفحة HTML واحدة بسيطة بدون أي فريم وورك</p>
+    </header>
+
+    <!-- About -->
+    <section>
+        <h2>عن الموقع</h2>
+        <p>
+            دي صفحة تجريبية معمولة بـ HTML و CSS فقط، مناسبة لعرض فكرة،
+            بورتفوليو، أو لاندنج بيج بسيطة.
+        </p>
+    </section>
+
+    <!-- Services -->
+    <section>
+        <h2>الخدمات</h2>
+        <div class="services">
+            <div class="card">
+                <h3>تصميم مواقع</h3>
+                <p>تصميم صفحات بسيطة وسريعة باستخدام HTML و CSS</p>
+            </div>
+            <div class="card">
+                <h3>برمجة</h3>
+                <p>تنفيذ أفكارك وتحويلها لمواقع عملية</p>
+            </div>
+            <div class="card">
+                <h3>دعم فني</h3>
+                <p>مساعدة وتطوير مستمر للموقع</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section>
+        <h2>تواصل معنا</h2>
+        <div class="contact">
+            <form>
+                <input type="text" placeholder="الاسم">
+                <input type="email" placeholder="البريد الإلكتروني">
+                <textarea rows="5" placeholder="رسالتك"></textarea>
+                <button type="submit">إرسال</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        © 2026 جميع الحقوق محفوظة
+    </footer>
+
+</body>
+</html>
